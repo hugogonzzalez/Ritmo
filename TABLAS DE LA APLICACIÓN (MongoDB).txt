@@ -160,7 +160,7 @@ Campos propios:
 Uso:
 - Admin: decide qué puede hacer cada usuario
 
-
+Apuntes:
 
 service: validar id y slug que sea único les relationships feches, stock y los campos
 
@@ -215,4 +215,17 @@ la lista de deseos iria en navbar y tendria una page propia y hay saldria la lis
 
 comentarios genera tabla relationships tienes que estar logueado si o si rutas con middelware auth en el cliente impacta no tendrian page propia impacta en el details
 
-dashboard hacer una categoria el sentimiento de los productos lee todos los comentarios de ese producto si el resultado es positivo negativo o neutral 
+dashboard hacer una categoria el sentimiento de los productos lee todos los comentarios de ese producto si el resultado es positivo negativo o neutral
+
+
+
+vale vamos a confirmar lo del pago endpoint 1 paso checkout que prepara las tablas reserva el stock y eso 2 paso Stripe el create_intent el 3 confitma la idempotencia key y llama al confirmpayment que es el paso 4 y el 5 reflejarlo en dasboard admin y profile comprueba que mi codigo hace esto
+
+esto es lo que no tiene que pasar:
+
+doble_click al pagar: si pulsas 2 veces que no haga 2 pagos solo 1
+t_reserva
+user cierra, recarga, volver atras ahi hay que proteger el pago en estas situaciones 
+pago cuando expira justo en ese momento la reserva 
+stock cambia a 0 justo cuando va a pagar
+integridad referencial en el dashboard admin cuando una variante tiene tickets y bokings no se puede desactivar una variante si tiene asociada eso
